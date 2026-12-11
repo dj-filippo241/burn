@@ -8,7 +8,7 @@ nuove ci sono.
 |---|---|
 | `/burn:spunto` | almeno cinque idee di progetti, dai tuoi progetti e da fuori, poi un'intervista |
 | `/burn:termini` | il quaderno delle parole tecniche che Claude usa con te, con cosa vogliono dire |
-| `/burn:ripasso` | i todo aperti di tutti i progetti, uno per volta: chiudi, scarta, sposta o tieni |
+| `/burn:ripasso` | i todo aperti di tutti i progetti, controllati prima e spiegati uno per uno: chiudi, scarta, sposta o tieni |
 | `/burn:costi` | quanto hai consumato, settimana per settimana, e tre modi per spendere meno |
 | `/burn:errori` | gli errori che tornano nelle tue sessioni e cosa li ferma |
 | `/burn:sgombero` | i file fatti con Claude che non servono più; niente si cancella senza il tuo sì |
