@@ -1,0 +1,12 @@
+{
+  "name": "burn",
+  "owner": { "name": "dj-filippo241" },
+  "description": "Le routine settimanali di BURN per Claude Code con Arturo.",
+  "plugins": [
+    {
+      "name": "burn",
+      "description": "Le routine settimanali di BURN: spunto, termini, ripasso dei todo, costi, errori, file da sgomberare, conversazione.",
+      "source": "./plugins/burn"
+    }
+  ]
+}
