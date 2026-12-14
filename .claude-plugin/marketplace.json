@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "burn",
-      "description": "Le routine settimanali di BURN: spunto, termini, ripasso dei todo, costi, errori, file da sgomberare, conversazione.",
+      "description": "Le routine settimanali di BURN: spunto, termini, ripasso dei todo, costi, errori, file da sgomberare, conversazione. E un menu per aprire i progetti con un tasto.",
       "source": "./plugins/burn"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "name": "burn",
-  "version": "0.1.1",
-  "description": "Le routine settimanali di BURN: spunto, termini, ripasso dei todo, costi, errori, file da sgomberare, conversazione.",
+  "version": "0.2.0",
+  "description": "Le routine settimanali di BURN: spunto, termini, ripasso dei todo, costi, errori, file da sgomberare, conversazione. E un menu per aprire i progetti con un tasto.",
   "author": { "name": "dj-filippo241" },
   "homepage": "https://github.com/dj-filippo241/burn",
   "license": "MIT"
